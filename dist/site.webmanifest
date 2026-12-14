@@ -1,0 +1,10 @@
+{
+  "name": "Making Solutions Courier Services",
+  "short_name": "Making Solutions",
+  "theme_color": "#0B1F3A",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "icons": [
+    { "src": "/images/making-solutions-logo-cropped.png", "sizes": "634x413", "type": "image/png" }
+  ]
+}
